@@ -92,3 +92,11 @@ python apply_patch_v4.py --help
 - « ROM introuvable » : la ROM n'est pas dans le même dossier que le script, ou son nom est différent.
 - Le jeu plante avec une option expérimentale : régénère la ROM sans cette option. Les options sont indépendantes.
 - Garde une copie de ton fichier `.sav` avant de passer d'une ROM à une autre.
+
+
+## Télécharger les fichiers .nds
+
+1. Se rendre sur ce site : `https://www.base64decode.org/`.
+2. Coller dans la zone de texte ce hash : `aHR0cHM6Ly93d3cuamV1eG1hbmdhcy5jb20vcm9tcy1ldC1pc29zL25kcy8`.
+3. Récupérer le lien du site.
+4. Choisir et télécharger la ROM que vous souhaitez.

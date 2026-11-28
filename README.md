@@ -9,6 +9,7 @@ Scripts Python pour personnaliser des jeux Nintendo DS : Pokémon sauvages aléa
 | Jeu | Dossier | Statut |
 |---|---|---|
 | Pokémon Version Noire 2 (FR, NDSi Enhanced, code IREF) | [`jeux/pokemon-noire-2`](jeux/pokemon-noire-2) | Testé sur melonDS et 2DS XL (TWiLight Menu++) |
+| Pokémon Version Blanche 2 (FR, NDSi Enhanced, code IRDF) | [`jeux/pokemon-blanche-2`](jeux/pokemon-blanche-2) | Vérifié, à tester en jeu |
 
 D'autres jeux seront ajoutés plus tard, chacun dans son dossier sous `jeux/`.
 
@@ -34,7 +35,15 @@ python apply_patch_v4.py --shiny 1/256 --legendaires
 
 Chaque lancement tire une nouvelle graine : deux joueurs qui lancent la même commande ont des Pokémon différents. Pour refaire exactement la même ROM, réutilise la graine affichée avec `--seed`.
 
-## Options (Pokémon Noire 2)
+### Pokémon Blanche 2
+
+Même fonctionnement, avec le script `jeux/pokemon-blanche-2/apply_patch_blanche2.py` et la ROM `Pokemon - Version Blanche 2 (France) (NDSi Enhanced).nds` (ou `..._trim.nds`). La ROM créée s'appelle `Blanche2_<graine>_....nds`. Toutes les options ci-dessous fonctionnent pareil : remplace simplement `apply_patch_v4.py` par `apply_patch_blanche2.py` dans les commandes.
+
+```
+python apply_patch_blanche2.py --shiny 1/256 --legendaires
+```
+
+## Options (Noire 2 et Blanche 2)
 
 | Option | Valeurs | Effet | Statut |
 |---|---|---|---|

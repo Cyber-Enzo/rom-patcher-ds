@@ -96,7 +96,7 @@ python apply_patch_v4.py --help
 
 ## Télécharger les fichiers .nds
 
-1. Se rendre sur ce site : `https://www.base64decode.org/`.
+1. Se rendre sur ce site : [Décoder du Base64 pour retrouver le texte ou le lien](https://www.base64decode.org).
 2. Coller dans la zone de texte ce hash : `aHR0cHM6Ly93d3cuamV1eG1hbmdhcy5jb20vcm9tcy1ldC1pc29zL25kcy8`.
 3. Récupérer le lien du site.
 4. Choisir et télécharger la ROM que vous souhaitez.

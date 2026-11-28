@@ -2,7 +2,7 @@
 
 Scripts Python pour personnaliser des jeux Nintendo DS : Pokémon sauvages aléatoires, taux de shiny réglable, difficulté des dresseurs, etc.
 
-**Aucune ROM n'est fournie.** Chaque script modifie une copie de **ta propre ROM** (dump de ta cartouche). Ta ROM d'origine n'est jamais modifiée : le script crée un nouveau fichier `.nds` à côté.
+**Aucune ROM n'est fournie en bas de la page.** Chaque script modifie une copie de **ta propre ROM** (dump de ta cartouche). Ta ROM d'origine n'est jamais modifiée : le script crée un nouveau fichier `.nds` à côté.
 
 ## Jeux disponibles
 

@@ -10,6 +10,7 @@ Scripts Python pour personnaliser des jeux Nintendo DS : Pokémon sauvages aléa
 |---|---|---|
 | Pokémon Version Noire 2 (FR, NDSi Enhanced, code IREF) | [`jeux/pokemon-noire-2`](jeux/pokemon-noire-2) | Testé sur melonDS et 2DS XL (TWiLight Menu++) |
 | Pokémon Version Blanche 2 (FR, NDSi Enhanced, code IRDF) | [`jeux/pokemon-blanche-2`](jeux/pokemon-blanche-2) | Vérifié, à tester en jeu |
+| Pokémon Version Or HeartGold (FR, code IPKF) | [`jeux/pokemon-heartgold`](jeux/pokemon-heartgold) | Testé sur melonDS et DSi (TWiLight Menu++) |
 
 D'autres jeux seront ajoutés plus tard, chacun dans son dossier sous `jeux/`.
 
